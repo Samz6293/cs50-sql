@@ -1,0 +1,1 @@
+SELECT * from "episodes" WHERE "topic" LIKE '%code%' OR "topic" LIKE '%math%';

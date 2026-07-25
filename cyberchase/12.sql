@@ -1,0 +1,1 @@
+SELECT COUNT(DISTINCT "title") AS "Unique titles"  FROM "episodes";
